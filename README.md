@@ -70,6 +70,10 @@ I’m actively exploring opportunities to grow in data analytics and connect wit
   <h3>7️⃣ Graduation Project – EatWise</h3>
   📂 <a href="https://github.com/NorahAlomair/-Graduation-Project-EatWise-AI-Powered-Nutrition-App">GitHub Repo</a><br>
   AI-powered mobile application that helps users make healthier food choices through personalized meal recommendations, calorie tracking, grocery product recognition, and health alerts using Artificial Intelligence and Computer Vision.<br><br>
+
+  <h3>8️⃣ KKIA Flight Analytics</h3>
+📂 <a href="https://github.com/NorahAlomair/KKIA-Flight-Analytics">GitHub Repo</a><br>
+End-to-end airport data analytics project using Python for data cleaning and Power BI for interactive dashboard development, analyzing domestic and international passenger traffic from 2021 to September 2026.<br><br>
 </div>
 
 <hr/>
